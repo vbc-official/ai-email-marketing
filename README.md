@@ -49,22 +49,11 @@ Copy `skills/ai-email-marketing/` into `~/.gemini/config/skills/`, `~/.claude/sk
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-email-marketing/SKILL.md` and bilingual templates in `skills/ai-email-marketing/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Building automated lifecycle sequences: Welcome, Abandoned Cart, Post-Purchase, Onboarding, or Win-Back flows"*
 - *"Writing weekly or monthly newsletters, product launch announcements, or seasonal promo campaigns"*
 - *"Improving open rates and CTR through A/B subject lines, preview text pairing, and mobile-first formatting"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
