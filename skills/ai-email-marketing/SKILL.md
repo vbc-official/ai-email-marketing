@@ -1,15 +1,7 @@
 ---
 name: ai-email-marketing
-description: "Build automated drip sequences, newsletters, subject lines, and conversion CTAs. / Thiết kế chuỗi email chăm sóc tự động, bản tin và tiêu đề tăng tỷ lệ mở."
-metadata:
-  title: "AI Email Marketing"
-  group: "Global Bilingual"
-  target_users: "Marketers, E-commerce Brands / Đội Marketing, Chủ shop"
-  menu_categories:
-    - "Marketing"
-    - "Writing"
-    - "E-commerce"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Email Marketing: Build automated drip sequences, newsletters, subject lines, and conversion CTAs. / Thiết kế chuỗi email chăm sóc tự động, bản tin và tiêu đề tăng tỷ lệ mở.
 ---
 
 # AI Email Marketing
