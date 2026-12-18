@@ -1,7 +1,7 @@
 ---
 name: ai-email-marketing
 description: >-
-  Use when applying AI Email Marketing: Build automated drip sequences, newsletters, subject lines, and conversion CTAs. / Thiết kế chuỗi email chăm sóc tự động, bản tin và tiêu đề tăng tỷ lệ mở.
+  Use when you need to build automated drip sequences, newsletters, subject lines, and conversion CTAs | Kích hoạt khi cần thiết kế chuỗi email chăm sóc tự động, bản tin và tiêu đề tăng tỷ lệ mở.
 ---
 
 # AI Email Marketing
